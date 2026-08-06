@@ -37,7 +37,7 @@
 
 ## Selected work
 
-<sub>Engineering in the open — public research and tooling is published on our founder's profile, <a href="https://github.com/mirijanristic"><b>@mirijanristic</b></a>.</sub>
+<sub>Engineering in the open - public research and tooling is published on our founder's profile, <a href="https://github.com/mirijanristic"><b>@mirijanristic</b></a>.</sub>
 
 <table>
 <tr>
@@ -45,14 +45,14 @@
 <a href="https://github.com/mirijanristic/AnonLicenseLab"><b>AnonLicenseLab</b></a><br>
 <sub><code>C#</code> <code>RUST FFI</code> <code>ZK</code></sub>
 </td>
-<td valign="top"><sub>Privacy-preserving license verification with unlinkable BBS proofs — expiry enforcement, replay protection, and a .NET 10 / Rust FFI stack.</sub></td>
+<td valign="top"><sub>Privacy-preserving license verification with unlinkable BBS proofs - expiry enforcement, replay protection, and a .NET 10 / Rust FFI stack.</sub></td>
 </tr>
 <tr>
 <td width="34%" valign="top">
 <a href="https://github.com/mirijanristic/BbsSpike"><b>BbsSpike</b></a><br>
 <sub><code>C#</code> <code>CRYPTOGRAPHY</code></sub>
 </td>
-<td valign="top"><sub>BBS signatures over BLS12-381, wrapped for .NET — key generation, signing, verification and selective-disclosure proofs, with full xUnit coverage.</sub></td>
+<td valign="top"><sub>BBS signatures over BLS12-381, wrapped for .NET - key generation, signing, verification and selective-disclosure proofs, with full xUnit coverage.</sub></td>
 </tr>
 <tr>
 <td width="34%" valign="top">
@@ -66,14 +66,7 @@
 <a href="https://github.com/mirijanristic/SharpView"><b>SharpView</b></a><br>
 <sub><code>C#</code> <code>DIRECT3D 12</code></sub>
 </td>
-<td valign="top"><sub>GPU-accelerated image viewer for Windows — instant folder browsing, pixel-perfect 1:1 rendering, near-zero cost when idle.</sub></td>
-</tr>
-<tr>
-<td width="34%" valign="top">
-<a href="https://github.com/mirijanristic/paperstrawpreview"><b>paperstrawpreview</b></a><br>
-<sub><code>WEB</code> <code>3D</code></sub>
-</td>
-<td valign="top"><sub>Web-based 3D visualization for product texture previews — straight in the browser, no install.</sub></td>
+<td valign="top"><sub>GPU-accelerated image viewer for Windows - instant folder browsing, pixel-perfect 1:1 rendering, near-zero cost when idle.</sub></td>
 </tr>
 </table>
 
@@ -93,7 +86,7 @@
 
 ## Small team, sharp edges
 
-<sub>Finity Software is a senior-only engineering studio. We stay deliberately small so every project gets people who have shipped and operated systems at scale — no hand-offs, no juniors learning on your budget. We write software the way we wish more software were written: measured, observable, and built to outlast its authors.</sub>
+<sub>Finity Software is a senior-only engineering studio. We stay deliberately small so every project gets people who have shipped and operated systems at scale - no hand-offs, no juniors learning on your budget. We write software the way we wish more software were written: measured, observable, and built to outlast its authors.</sub>
 
 <div align="center">
 <br>
@@ -104,8 +97,8 @@
 
 ---
 
-<sub>Tell us what you are building, or what is breaking — we reply within one business day.</sub>
+<sub>Tell us what you are building, or what is breaking - we reply within one business day.</sub>
 
-<sub>From idea to production — we engineer software that <b>lasts</b>.</sub>
+<sub>From idea to production - we engineer software that <b>lasts</b>.</sub>
 
 </div>
