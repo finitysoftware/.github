@@ -37,7 +37,7 @@
 
 ## Selected work
 
-<sub>Engineering in the open - public research and tooling is published on profile, <a href="https://github.com/mirijanristic"><b>@mirijanristic</b></a>.</sub>
+<sub>Engineering in the open - public research and tooling is published on profile <a href="https://github.com/mirijanristic"><b>@mirijanristic</b></a>.</sub>
 
 <table>
 <tr>
