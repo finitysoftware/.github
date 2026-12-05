@@ -82,26 +82,30 @@ The people who design your software with you also write the code and run it in p
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><img src="./assets/studio-chip.svg" width="36" height="36" alt=""></p>
+      <p><img src="./assets/studio-chip.svg" width="36" height="36" align="bottom" alt=""><picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="48" align="bottom" alt=""></picture></p>
       <p><strong>Industrial &amp; manufacturing</strong></p>
-      <p>We build simulators, numerical tools and device drivers for engineers working on microprocessors and microcontrollers.</p>
+      <div>We build simulators, numerical tools and device drivers for engineers working on microprocessors and microcontrollers.</div>
+      <picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="12" align="left" alt=""></picture>
     </td>
     <td width="50%" valign="top">
-      <p><img src="./assets/studio-tools.svg" width="36" height="36" alt=""></p>
+      <p><img src="./assets/studio-tools.svg" width="36" height="36" align="bottom" alt=""><picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="48" align="bottom" alt=""></picture></p>
       <p><strong>Custom software &amp; internal tools</strong></p>
-      <p>We build web platforms, desktop apps and back-office tools around the way your team works.</p>
+      <div>We build web platforms, desktop apps and back-office tools around the way your team works.</div>
+      <picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="12" align="left" alt=""></picture>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><img src="./assets/studio-data.svg" width="36" height="36" alt=""></p>
+      <p><img src="./assets/studio-data.svg" width="36" height="36" align="bottom" alt=""><picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="48" align="bottom" alt=""></picture></p>
       <p><strong>AI &amp; data engineering</strong></p>
-      <p>We build data pipelines for analysts, search tools for internal knowledge, and assistants that fit into existing workflows.</p>
+      <div>We build data pipelines for analysts, search tools for internal knowledge, and assistants that fit into existing workflows.</div>
+      <picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="12" align="left" alt=""></picture>
     </td>
     <td width="50%" valign="top">
-      <p><img src="./assets/studio-security.svg" width="36" height="36" alt=""></p>
+      <p><img src="./assets/studio-security.svg" width="36" height="36" align="bottom" alt=""><picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="48" align="bottom" alt=""></picture></p>
       <p><strong>Security audits &amp; rescue</strong></p>
-      <p>We review code, model threats and fix the security, reliability and performance issues we find.</p>
+      <div>We review code, model threats and fix the security, reliability and performance issues we find.</div>
+      <picture><img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pix.gif" width="12" align="left" alt=""></picture>
     </td>
   </tr>
 </table>
