@@ -1,104 +1,126 @@
 <div align="center">
 
-<!-- Kad budeš imao logo kao SVG/PNG, ubaci ga u ovaj isti .github repo i zamijeni naslov ispod sa:
-     <img src="logo.svg" width="340" alt="finity software">
-     (može i <picture> sa dark/light varijantom) -->
-
-# Finity Software
-
-**We build precise software.**
-
-<sub>S E C U R E &nbsp;·&nbsp; S C A L A B L E &nbsp;·&nbsp; T H O U G H T F U L</sub>
-
-<br>
-
-[![Website](https://img.shields.io/badge/WEBSITE-finitysoftware.io-4fd1c5?style=flat-square&labelColor=080910)](https://finitysoftware.io)
-[![Mail](https://img.shields.io/badge/MAIL-office@finitysoftware.io-4fd1c5?style=flat-square&labelColor=080910)](mailto:office@finitysoftware.io)
-[![Base](https://img.shields.io/badge/BASE-Remote%20%C2%B7%20CET-4fd1c5?style=flat-square&labelColor=080910)](https://finitysoftware.io)
+<h1><img src="./assets/finity-header.svg" width="100%" alt="Finity Software - Explore our GitHub"></h1>
 
 </div>
 
-<br>
+<h2 align="center">We build the software behind the work.</h2>
 
-## What we build
+<p align="center"><strong>Before and after a chip reaches production</strong>, we help engineers explore what happens when a parameter changes.<br>
+<strong>At a developer’s desk</strong>, our tools help people review code, catch unit errors and work with Git.</p>
+
+<p align="center">
+  <a href="mailto:hello@finitysoftware.io"><img src="./assets/contact-button.svg" width="210" height="38" alt="Start a conversation"></a>
+  &nbsp;
+  <a href="https://finitysoftware.io"><img src="./assets/studio-button.svg" width="158" height="38" alt="Visit our website"></a>
+</p>
+
+<a name="products"></a>
+
+<h2 align="center"><img src="./assets/our-products.svg" width="400" alt="Our products"></h2>
 
 <table>
-<tr>
-<td width="50%" valign="top"><b>Custom Software</b><br><sub>Web platforms and internal tools designed around your exact workflow, built to evolve with you.</sub></td>
-<td width="50%" valign="top"><b>Cloud &amp; DevOps</b><br><sub>Infrastructure as code, CI/CD pipelines and observability that keep releases boring and uptime high.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>AI &amp; Data</b><br><sub>Practical machine intelligence: pipelines, search, and assistants wired into products people already use.</sub></td>
-<td width="50%" valign="top"><b>Audits &amp; Rescue</b><br><sub>Security reviews, performance work and rescue missions for codebases that grew faster than their foundations.</sub></td>
-</tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><a href="https://github.com/finitysoftware/trag"><img src="./assets/trag-title.svg" width="100%" alt="Trag"></a></p>
+      <p><strong>Native Git client for Windows and Linux</strong></p>
+      <p>Read history, review a diff and commit from one window. Trag uses your existing Git installation, including your configuration and hooks.</p>
+      <p><code>Avalonia</code> <code>Native AOT</code></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><a href="https://github.com/finitysoftware/etalon"><img src="./assets/etalon-title.svg" width="100%" alt="Etalon"></a></p>
+      <p><strong>Type-safe physical quantities for .NET</strong></p>
+      <p>Divide a length by a duration and you get a velocity. Try adding the two and the compiler catches the mistake.</p>
+      <p><code>C#</code> <code>Roslyn source generators</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><a href="https://github.com/finitysoftware/glimpse"><img src="./assets/glimpse-title.svg" width="100%" alt="Glimpse"></a></p>
+      <p><strong>Read-only links to private code</strong></p>
+      <p>Choose what a reviewer can see in a private GitHub or GitLab repository. They open one link in their browser. You decide when access ends.</p>
+      <p><code>PHP</code> <code>React</code> <code>TypeScript</code></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><a href="https://github.com/finitysoftware/graylight"><img src="./assets/graylight-title.svg" width="100%" alt="Graylight"></a></p>
+      <p><strong>Image viewer for Windows</strong></p>
+      <p>Browse camera RAW files, PSDs and photos at full resolution. Graylight prepares the next image while you look at this one.</p>
+      <p><code>Direct3D 12</code> <code>Native AOT</code></p>
+    </td>
+  </tr>
+</table>
+
+<h2 align="center"><img src="./assets/in-development.svg" width="443" alt="In development"></h2>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3><img src="./assets/emberlatch.svg" width="58" height="58" alt=""><br>EmberLatch</h3>
+      <p><strong>Runtime protection</strong></p>
+      <p>Designed to detect and block code injection, hooking and in-memory threats in running processes.</p>
+      <p><code>Rust</code> <code>Security</code></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3><img src="./assets/whisper.svg" width="58" height="58" alt=""><br>Whisper</h3>
+      <p><strong>End-to-end encrypted messaging</strong></p>
+      <p>Your phone encrypts each message for its recipient. Each request uses a fresh ZK proof without revealing your identity.</p>
+      <p><code>.NET</code> <code>Privacy</code></p>
+    </td>
+  </tr>
 </table>
 
 <br>
 
-## Selected work
+<a name="inside-the-studio"></a>
+<a name="what-we-do"></a>
+<a name="behind-the-code"></a>
+<h2><img src="./assets/inside-the-studio.svg" width="100%" alt="Behind the code"></h2>
 
-<sub>Engineering in the open - public research and tooling is published on profile <a href="https://github.com/mirijanristic"><b>@mirijanristic</b></a>.</sub>
-
-<table>
-<tr>
-<td width="34%" valign="top">
-<a href="https://github.com/mirijanristic/AnonLicenseLab"><b>AnonLicenseLab</b></a><br>
-<sub><code>C#</code> <code>RUST FFI</code> <code>ZK</code></sub>
-</td>
-<td valign="top"><sub>Privacy-preserving license verification with unlinkable BBS proofs - expiry enforcement, replay protection, and a .NET 10 / Rust FFI stack.</sub></td>
-</tr>
-<tr>
-<td width="34%" valign="top">
-<a href="https://github.com/mirijanristic/BbsSpike"><b>BbsSpike</b></a><br>
-<sub><code>C#</code> <code>CRYPTOGRAPHY</code></sub>
-</td>
-<td valign="top"><sub>BBS signatures over BLS12-381, wrapped for .NET - key generation, signing, verification and selective-disclosure proofs, with full xUnit coverage.</sub></td>
-</tr>
-<tr>
-<td width="34%" valign="top">
-<a href="https://github.com/mirijanristic/PhysicalQuantities"><b>PhysicalQuantities</b></a><br>
-<sub><code>C#</code> <code>ROSLYN</code></sub>
-</td>
-<td valign="top"><sub>Zero-overhead, compile-time type-safe physical quantities for .NET, generated by a Roslyn source generator. Wrong physics doesn't compile.</sub></td>
-</tr>
-<tr>
-<td width="34%" valign="top">
-<a href="https://github.com/mirijanristic/SharpView"><b>SharpView</b></a><br>
-<sub><code>C#</code> <code>DIRECT3D 12</code></sub>
-</td>
-<td valign="top"><sub>GPU-accelerated image viewer for Windows - instant folder browsing, pixel-perfect 1:1 rendering, near-zero cost when idle.</sub></td>
-</tr>
-</table>
-
-<br>
-
-## Tools we trust
+<p align="center"><img src="./assets/team-heading.svg" width="280" height="34" alt="A team of senior engineers."><br>
+The people who design your software with you also write the code and run it in production.</p>
 
 <table>
-<tr>
-<td width="33%" valign="top"><sub><b>LANGUAGES</b></sub><br><br><code>C#</code> <code>Rust</code> <code>Python</code> <code>TypeScript</code> <code>PHP</code></td>
-<td width="33%" valign="top"><sub><b>PLATFORM</b></sub><br><br><code>.NET 10</code> <code>ASP.NET Core</code> <code>Next.js</code> <code>AWS</code> <code>PostgreSQL</code> <code>Redis</code></td>
-<td width="33%" valign="top"><sub><b>PRACTICE</b></sub><br><br><code>Roslyn source generators</code> <code>Native FFI interop</code> <code>Performance profiling</code> <code>Threat modeling</code> <code>Offensive security</code></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="./assets/studio-chip.svg" width="36" height="36" alt=""></p>
+      <p><strong>Industrial &amp; manufacturing</strong></p>
+      <p>We build simulators, numerical tools and device drivers for engineers working on microprocessors and microcontrollers.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="./assets/studio-tools.svg" width="36" height="36" alt=""></p>
+      <p><strong>Custom software &amp; internal tools</strong></p>
+      <p>We build web platforms, desktop apps and back-office tools around the way your team works.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="./assets/studio-data.svg" width="36" height="36" alt=""></p>
+      <p><strong>AI &amp; data engineering</strong></p>
+      <p>We build data pipelines for analysts, search tools for internal knowledge, and assistants that fit into existing workflows.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="./assets/studio-security.svg" width="36" height="36" alt=""></p>
+      <p><strong>Security audits &amp; rescue</strong></p>
+      <p>We review code, model threats and fix the security, reliability and performance issues we find.</p>
+    </td>
+  </tr>
 </table>
 
-<br>
+<h3 align="center"><img src="./assets/tools-heading.svg" width="260" alt="Tools we work with"></h3>
 
-## Small team, sharp edges
-
-<sub>Finity Software is a senior-only engineering studio. We stay deliberately small so every project gets people who have shipped and operated systems at scale - no hand-offs, no juniors learning on your budget. We write software the way we wish more software were written: measured, observable, and built to outlast its authors.</sub>
-
-<div align="center">
-<br>
-
-**3+** <sub>YEARS SHIPPING</sub> &nbsp;&nbsp;·&nbsp;&nbsp; **12+** <sub>PROJECTS LIVE</sub> &nbsp;&nbsp;·&nbsp;&nbsp; **99.9%** <sub>FLEET UPTIME</sub>
-
-<br>
+<p align="center">
+  <img src="./assets/tools-languages.svg" width="272" alt="Languages: C#, Rust, Python, TypeScript, PHP, Kotlin.">
+  <img src="./assets/tools-platforms.svg" width="272" alt="Platforms and infrastructure: .NET, Next.js, Flutter, AWS, PostgreSQL, Redis.">
+  <img src="./assets/tools-practice.svg" width="272" alt="Engineering practices: Simulation &amp; Numerical modeling, Native interoperability, Performance profiling, Threat modeling.">
+</p>
 
 ---
 
-<sub>Tell us what you are building, or what is breaking - we reply within one business day.</sub>
+<p align="center"><img src="./assets/contact-heading.svg" width="260" height="38" alt="Start a conversation"><br>
+Tell us what you’re building or where you’re stuck.</p>
 
-<sub>From idea to production - we engineer software that <b>lasts</b>.</sub>
+<p align="center">
+  <a href="mailto:hello@finitysoftware.io"><img src="./assets/footer-email.svg" width="270" height="48" alt="hello@finitysoftware.io"></a>
+</p>
 
-</div>
+<p align="center"><sub>Remote team &nbsp;·&nbsp; Central European time &nbsp;·&nbsp; <a href="https://finitysoftware.io">finitysoftware.io</a></sub></p>
