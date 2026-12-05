@@ -17,8 +17,8 @@
     <text x="21" y="97">C#</text>
     <text x="21" y="120">Rust</text>
     <text x="21" y="143">Python</text>
-    <text x="150" y="97">TypeScript</text>
-    <text x="150" y="120">PHP</text>
-    <text x="150" y="143">Kotlin</text>
+    <text x="150" y="97">PHP</text>
+    <text x="150" y="120">Kotlin</text>
+    <text x="150" y="143">TypeScript</text>
   </g>
 </svg>
