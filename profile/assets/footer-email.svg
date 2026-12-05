@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="48" viewBox="0 0 270 48">
+  <title>hello@finitysoftware.io</title>
+  <rect x=".5" y=".5" width="269" height="47" rx="10" fill="#142b32" stroke="#406b70"/>
+  <rect x="8" y="8" width="32" height="32" rx="7" fill="#4fd1c5"/>
+  <g fill="none" stroke="#103236" stroke-width="1.6" stroke-linejoin="round">
+    <rect x="15" y="17.5" width="18" height="13" rx="2"/>
+    <path d="m16 19 8 6 8-6"/>
+  </g>
+  <text x="51" y="30" fill="#edf7f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600">hello@finitysoftware.io</text>
+  <path d="M240 24h13m-5-5 5 5-5 5" fill="none" stroke="#74dcd1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

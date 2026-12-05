@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="56" viewBox="0 0 408 56" role="img" aria-labelledby="title">
+  <title id="title">In development</title>
+  <defs>
+    <linearGradient id="rule">
+      <stop stop-color="#469e97" stop-opacity="0"/>
+      <stop offset="1" stop-color="#469e97" stop-opacity=".8"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#rule)">
+    <rect x="2" y="28" width="55" height="1.5"/>
+    <rect x="2" y="28" width="55" height="1.5" transform="translate(408 0) scale(-1 1)"/>
+  </g>
+  <g transform="translate(69 16)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m3 16 13-13 5 5L8 21l-6 1Z" fill="none" stroke="#4fd1c5" stroke-width="2"/>
+    <path d="m14 5 5 5M3 16l5 5" fill="none" stroke="#4fd1c5" stroke-width="2"/>
+    <path d="m17 2 1-1a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3l-1 1Z" fill="#de824f"/>
+  </g>
+  <text x="104" y="39" fill="#4FD1C5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" letter-spacing="-1"><tspan font-weight="400">In </tspan><tspan font-weight="700">development</tspan></text>
+</svg>

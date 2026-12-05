@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="186" viewBox="0 0 272 186">
+  <title>Platforms &amp; infrastructure</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#212e45"/>
+      <stop offset="1" stop-color="#101823"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="271" height="185" rx="12" fill="url(#surface)" stroke="#8dbaff" stroke-opacity=".32"/>
+  <path d="M21 23h30" stroke="#8dbaff" stroke-width="2.5"/>
+  <g transform="translate(224 14)" fill="none" stroke="#8dbaff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m13 0 12 6-12 6L1 6Zm-12 11 12 6 12-6m-24 5 12 6 12-6"/>
+  </g>
+  <text x="20" y="58" fill="#f2f6f7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="650" letter-spacing="-.45">Platforms &amp; infrastructure</text>
+  <path d="M21 71h230" stroke="#8dbaff" stroke-opacity=".24"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" fill="#d3dfe4">
+    <text x="21" y="97">.NET</text>
+    <text x="21" y="120">Next.js</text>
+    <text x="21" y="143">Flutter</text>
+    <text x="150" y="97">AWS</text>
+    <text x="150" y="120">PostgreSQL</text>
+    <text x="150" y="143">Redis</text>
+  </g>
+</svg>
