@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="./assets/finity-header.svg" width="100%" alt="Finity Software - Explore our GitHub"></h1>
+<h1><picture><source media="(max-width: 600px)" srcset="./assets/mobile/finity-header.svg"><img src="./assets/finity-header.svg" width="100%" alt="Finity Software - Explore our GitHub"></picture></h1>
 
 </div>
 
@@ -22,13 +22,13 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><a href="https://github.com/finitysoftware/trag"><img src="./assets/trag-title.svg" width="100%" alt="Trag"></a></p>
+      <p><a href="https://github.com/finitysoftware/trag"><picture><source media="(max-width: 600px)" srcset="./assets/mobile/trag-title.svg"><img src="./assets/trag-title.svg" width="100%" alt="Trag"></picture></a></p>
       <p><strong>Native Git client for Windows and Linux</strong></p>
       <p>Read history, review a diff and commit from one window. Trag uses your existing Git installation, including your configuration and hooks.</p>
       <p><code>Avalonia</code> <code>Native AOT</code></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><a href="https://github.com/finitysoftware/etalon"><img src="./assets/etalon-title.svg" width="100%" alt="Etalon"></a></p>
+      <p><a href="https://github.com/finitysoftware/etalon"><picture><source media="(max-width: 600px)" srcset="./assets/mobile/etalon-title.svg"><img src="./assets/etalon-title.svg" width="100%" alt="Etalon"></picture></a></p>
       <p><strong>Type-safe physical quantities for .NET</strong></p>
       <p>Divide a length by a duration and you get a velocity. Try adding the two and the compiler catches the mistake.</p>
       <p><code>C#</code> <code>Roslyn source generators</code></p>
@@ -36,13 +36,13 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><a href="https://github.com/finitysoftware/glimpse"><img src="./assets/glimpse-title.svg" width="100%" alt="Glimpse"></a></p>
+      <p><a href="https://github.com/finitysoftware/glimpse"><picture><source media="(max-width: 600px)" srcset="./assets/mobile/glimpse-title.svg"><img src="./assets/glimpse-title.svg" width="100%" alt="Glimpse"></picture></a></p>
       <p><strong>Read-only links to private code</strong></p>
       <p>Choose what a reviewer can see in a private GitHub or GitLab repository. They open one link in their browser. You decide when access ends.</p>
       <p><code>PHP</code> <code>React</code> <code>TypeScript</code></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><a href="https://github.com/finitysoftware/graylight"><img src="./assets/graylight-title.svg" width="100%" alt="Graylight"></a></p>
+      <p><a href="https://github.com/finitysoftware/graylight"><picture><source media="(max-width: 600px)" srcset="./assets/mobile/graylight-title.svg"><img src="./assets/graylight-title.svg" width="100%" alt="Graylight"></picture></a></p>
       <p><strong>Image viewer for Windows</strong></p>
       <p>Browse camera RAW files, PSDs and photos at full resolution. Graylight prepares the next image while you look at this one.</p>
       <p><code>Direct3D 12</code> <code>Native AOT</code></p>
@@ -113,7 +113,7 @@ The people who design your software with you also write the code and run it in p
 <h3 align="center"><img src="./assets/tools-heading.svg" width="260" alt="Tools we work with"></h3>
 
 <p align="center">
-  <img src="./assets/tools-languages.svg" width="272" alt="Languages: C#, Rust, Python, TypeScript, PHP, Kotlin.">
+  <img src="./assets/tools-languages.svg?v=2" width="272" alt="Languages: C#, Rust, Python, PHP, Kotlin, TypeScript.">
   <img src="./assets/tools-platforms.svg" width="272" alt="Platforms and infrastructure: .NET, Next.js, Flutter, AWS, PostgreSQL, Redis.">
   <img src="./assets/tools-practice.svg" width="272" alt="Engineering practices: Simulation &amp; Numerical modeling, Native interoperability, Performance profiling, Threat modeling.">
 </p>
